@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thank you | Alpha Consultancy Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+<style>
+  :root{--ink:#102a2a;--ink-soft:#365252;--brand:#0f6b5c;--brand-dark:#0a4f45;--brand-light:#e6f4f0;--line:#dbeae5;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:"Inter",system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#f4faf8;min-height:100vh;display:grid;place-items:center;padding:24px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:44px 36px;max-width:520px;text-align:center;box-shadow:0 24px 60px rgba(16,42,42,.12);}
+  .badge{width:64px;height:64px;border-radius:50%;background:var(--brand-light);display:grid;place-items:center;margin:0 auto 22px;}
+  .badge svg{width:32px;height:32px;color:var(--brand);}
+  h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.8rem;margin:0 0 12px;letter-spacing:-.01em;line-height:1.2;}
+  p{color:var(--ink-soft);margin:0 0 1em;}
+  .actions{display:flex;flex-direction:column;gap:10px;margin-top:24px;}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .18s ease,transform .18s ease;}
+  .btn-primary{background:var(--brand);color:#fff;}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px);}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .btn-wa{background:#25D366;color:#fff;}
+  .btn-wa:hover{background:#1ebe5b;transform:translateY(-1px);}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>
+    </div>
+    <h1>Thank you — your enquiry is with us</h1>
+    <p>We’ve received your message and will reply within one working day. If your matter is urgent, please call or WhatsApp us directly.</p>
+    <div class="actions">
+      <a class="btn btn-wa" href="https://wa.me/254700000000?text=Hello%20Alpha%20Consultancy%20Services%2C%20I%20just%20sent%20an%20enquiry." target="_blank" rel="noopener">Message us on WhatsApp</a>
+      <a class="btn btn-primary" href="https://calendly.com/alpha-consultancy/consultation" target="_blank" rel="noopener">Book a consultation</a>
+      <a class="btn btn-ghost" href="index.html">Back to homepage</a>
+    </div>
+  </div>
+</body>
+</html>
